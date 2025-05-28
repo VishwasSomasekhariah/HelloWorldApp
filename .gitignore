@@ -1,0 +1,19 @@
+# Build output
+HelloWorldApp/bin/
+HelloWorldApp/obj/
+
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.deps.json
+*.runtimeconfig.json
+
+# Project analysis output
+project_analysis/
+
+# IDE files
+.vscode/
+*.user
+*.suo
