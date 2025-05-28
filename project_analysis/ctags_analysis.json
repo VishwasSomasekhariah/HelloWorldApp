@@ -1,0 +1,762 @@
+{
+  "HelloWorldApp/WorkerB.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 1,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerB",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^    public class WorkerB : IWorker$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "class",
+        "inherits": "IWorker",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerB.Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^        public void Process()$/",
+        "language": "C#",
+        "line": 12,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.WorkerB",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerB.WorkerB",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^        public WorkerB(INotifier notifier)$/",
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerB",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerB._notifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^        private readonly INotifier _notifier;$/",
+        "file": true,
+        "language": "C#",
+        "line": 5,
+        "kind": "field",
+        "access": "private",
+        "scope": "HelloWorldApp.WorkerB",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^        public void Process()$/",
+        "language": "C#",
+        "line": 12,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.WorkerB",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "WorkerB",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^        public WorkerB(INotifier notifier)$/",
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerB",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "WorkerB",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^    public class WorkerB : IWorker$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "class",
+        "inherits": "IWorker",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "_notifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerB.cs",
+        "pattern": "/^        private readonly INotifier _notifier;$/",
+        "file": true,
+        "language": "C#",
+        "line": 5,
+        "kind": "field",
+        "access": "private",
+        "scope": "HelloWorldApp.WorkerB",
+        "scopeKind": "class"
+      }
+    ]
+  },
+  "HelloWorldApp/Program.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Program.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Program",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Program.cs",
+        "pattern": "/^    class Program$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "class",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Program.Main",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Program.cs",
+        "pattern": "/^        static void Main(string[] args)$/",
+        "file": true,
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "private",
+        "signature": "(string[] args)",
+        "scope": "HelloWorldApp.Program",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Main",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Program.cs",
+        "pattern": "/^        static void Main(string[] args)$/",
+        "file": true,
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "private",
+        "signature": "(string[] args)",
+        "scope": "HelloWorldApp.Program",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Program",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Program.cs",
+        "pattern": "/^    class Program$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "class",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      }
+    ]
+  },
+  "HelloWorldApp/WorkerC.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 1,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerC",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^    public class WorkerC : IWorker$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "class",
+        "inherits": "IWorker",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerC.Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^        public void Process()$/",
+        "language": "C#",
+        "line": 12,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.WorkerC",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerC.WorkerC",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^        public WorkerC(INotifier notifier)$/",
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerC",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerC._notifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^        private readonly INotifier _notifier;$/",
+        "file": true,
+        "language": "C#",
+        "line": 5,
+        "kind": "field",
+        "access": "private",
+        "scope": "HelloWorldApp.WorkerC",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^        public void Process()$/",
+        "language": "C#",
+        "line": 12,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.WorkerC",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "WorkerC",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^        public WorkerC(INotifier notifier)$/",
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerC",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "WorkerC",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^    public class WorkerC : IWorker$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "class",
+        "inherits": "IWorker",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "_notifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerC.cs",
+        "pattern": "/^        private readonly INotifier _notifier;$/",
+        "file": true,
+        "language": "C#",
+        "line": 5,
+        "kind": "field",
+        "access": "private",
+        "scope": "HelloWorldApp.WorkerC",
+        "scopeKind": "class"
+      }
+    ]
+  },
+  "HelloWorldApp/Worker_test.cs": {
+    "output": []
+  },
+  "HelloWorldApp/WorkerA.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 2,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerA",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^    public class WorkerA : IWorker$/",
+        "language": "C#",
+        "line": 4,
+        "kind": "class",
+        "inherits": "IWorker",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerA.Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^        public void Process()$/",
+        "language": "C#",
+        "line": 13,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.WorkerA",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerA.WorkerA",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^        public WorkerA(INotifier notifier)$/",
+        "language": "C#",
+        "line": 8,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerA",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerA._notifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^        private readonly INotifier _notifier;$/",
+        "file": true,
+        "language": "C#",
+        "line": 6,
+        "kind": "field",
+        "access": "private",
+        "scope": "HelloWorldApp.WorkerA",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^        public void Process()$/",
+        "language": "C#",
+        "line": 13,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.WorkerA",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "WorkerA",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^        public WorkerA(INotifier notifier)$/",
+        "language": "C#",
+        "line": 8,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerA",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "WorkerA",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^    public class WorkerA : IWorker$/",
+        "language": "C#",
+        "line": 4,
+        "kind": "class",
+        "inherits": "IWorker",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "_notifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerA.cs",
+        "pattern": "/^        private readonly INotifier _notifier;$/",
+        "file": true,
+        "language": "C#",
+        "line": 6,
+        "kind": "field",
+        "access": "private",
+        "scope": "HelloWorldApp.WorkerA",
+        "scopeKind": "class"
+      }
+    ]
+  },
+  "HelloWorldApp/IWorker.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/IWorker.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 1,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.IWorker",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/IWorker.cs",
+        "pattern": "/^    public interface IWorker$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "interface",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.IWorker.Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/IWorker.cs",
+        "pattern": "/^        void Process();$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.IWorker",
+        "scopeKind": "interface"
+      },
+      {
+        "_type": "tag",
+        "name": "IWorker",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/IWorker.cs",
+        "pattern": "/^    public interface IWorker$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "interface",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "Process",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/IWorker.cs",
+        "pattern": "/^        void Process();$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.IWorker",
+        "scopeKind": "interface"
+      }
+    ]
+  },
+  "HelloWorldApp/Manager.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Manager.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 4,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Manager",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Manager.cs",
+        "pattern": "/^    public class Manager : INotifier$/",
+        "language": "C#",
+        "line": 6,
+        "kind": "class",
+        "inherits": "INotifier",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Manager.Notify",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Manager.cs",
+        "pattern": "/^        public void Notify(string message)$/",
+        "language": "C#",
+        "line": 21,
+        "kind": "method",
+        "access": "public",
+        "signature": "(string message)",
+        "scope": "HelloWorldApp.Manager",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Manager.Run",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Manager.cs",
+        "pattern": "/^        public void Run()$/",
+        "language": "C#",
+        "line": 8,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.Manager",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Manager",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Manager.cs",
+        "pattern": "/^    public class Manager : INotifier$/",
+        "language": "C#",
+        "line": 6,
+        "kind": "class",
+        "inherits": "INotifier",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "Notify",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Manager.cs",
+        "pattern": "/^        public void Notify(string message)$/",
+        "language": "C#",
+        "line": 21,
+        "kind": "method",
+        "access": "public",
+        "signature": "(string message)",
+        "scope": "HelloWorldApp.Manager",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Run",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Manager.cs",
+        "pattern": "/^        public void Run()$/",
+        "language": "C#",
+        "line": 8,
+        "kind": "method",
+        "access": "public",
+        "signature": "()",
+        "scope": "HelloWorldApp.Manager",
+        "scopeKind": "class"
+      }
+    ]
+  },
+  "HelloWorldApp/INotifier.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/INotifier.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 1,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.INotifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/INotifier.cs",
+        "pattern": "/^    public interface INotifier$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "interface",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.INotifier.Notify",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/INotifier.cs",
+        "pattern": "/^        void Notify(string message);$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "method",
+        "access": "public",
+        "signature": "(string message)",
+        "scope": "HelloWorldApp.INotifier",
+        "scopeKind": "interface"
+      },
+      {
+        "_type": "tag",
+        "name": "INotifier",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/INotifier.cs",
+        "pattern": "/^    public interface INotifier$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "interface",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "Notify",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/INotifier.cs",
+        "pattern": "/^        void Notify(string message);$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "method",
+        "access": "public",
+        "signature": "(string message)",
+        "scope": "HelloWorldApp.INotifier",
+        "scopeKind": "interface"
+      }
+    ]
+  },
+  "HelloWorldApp/WorkerFactory.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "CreateWorkers",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerFactory.cs",
+        "pattern": "/^        public static IEnumerable<IWorker> CreateWorkers(INotifier notifier)$/",
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerFactory",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerFactory.cs",
+        "pattern": "/^namespace HelloWorldApp$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerFactory",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerFactory.cs",
+        "pattern": "/^    public static class WorkerFactory$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "class",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.WorkerFactory.CreateWorkers",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerFactory.cs",
+        "pattern": "/^        public static IEnumerable<IWorker> CreateWorkers(INotifier notifier)$/",
+        "language": "C#",
+        "line": 7,
+        "kind": "method",
+        "access": "public",
+        "signature": "(INotifier notifier)",
+        "scope": "HelloWorldApp.WorkerFactory",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "WorkerFactory",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/WorkerFactory.cs",
+        "pattern": "/^    public static class WorkerFactory$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "class",
+        "access": "public",
+        "scope": "HelloWorldApp",
+        "scopeKind": "namespace"
+      }
+    ]
+  },
+  "HelloWorldApp/Utilities/Helper.cs": {
+    "output": [
+      {
+        "_type": "tag",
+        "name": "FormatMessage",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Utilities/Helper.cs",
+        "pattern": "/^        public static string FormatMessage(string workerName, string text)$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "method",
+        "access": "public",
+        "signature": "(string workerName, string text)",
+        "scope": "HelloWorldApp.Utilities.Helper",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Utilities",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Utilities/Helper.cs",
+        "pattern": "/^namespace HelloWorldApp.Utilities$/",
+        "language": "C#",
+        "line": 1,
+        "kind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Utilities.Helper",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Utilities/Helper.cs",
+        "pattern": "/^    public static class Helper$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "class",
+        "access": "public",
+        "scope": "HelloWorldApp.Utilities",
+        "scopeKind": "namespace"
+      },
+      {
+        "_type": "tag",
+        "name": "HelloWorldApp.Utilities.Helper.FormatMessage",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Utilities/Helper.cs",
+        "pattern": "/^        public static string FormatMessage(string workerName, string text)$/",
+        "language": "C#",
+        "line": 5,
+        "kind": "method",
+        "access": "public",
+        "signature": "(string workerName, string text)",
+        "scope": "HelloWorldApp.Utilities.Helper",
+        "scopeKind": "class"
+      },
+      {
+        "_type": "tag",
+        "name": "Helper",
+        "path": "/opt/HelloWorldApp/HelloWorldApp/Utilities/Helper.cs",
+        "pattern": "/^    public static class Helper$/",
+        "language": "C#",
+        "line": 3,
+        "kind": "class",
+        "access": "public",
+        "scope": "HelloWorldApp.Utilities",
+        "scopeKind": "namespace"
+      }
+    ]
+  }
+}
