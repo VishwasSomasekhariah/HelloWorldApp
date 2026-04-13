@@ -38,3 +38,12 @@ bld/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Project analysis output
+project_analysis/
+
+# Page index data
+.pageindex/
+
+# Redis dump
+dump.rdb
