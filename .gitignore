@@ -2,18 +2,48 @@
 HelloWorldApp/bin/
 HelloWorldApp/obj/
 
-# Build artifacts
-*.dll
-*.exe
-*.pdb
-*.cache
-*.deps.json
-*.runtimeconfig.json
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
 # Project analysis output
 project_analysis/
 
-# IDE files
-.vscode/
-*.user
-*.suo
+# Page index data
+.pageindex/
+
+# Redis dump
+dump.rdb
